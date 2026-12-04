@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "parc-st"
+version = "1.0.0"
+description = "Spectral-temporal post-adaptation residual calibration for online time series forecasting"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = ["torch>=1.12"]
+
+[tool.setuptools]
+packages = ["parc_st", "integrations"]
